@@ -1,0 +1,7 @@
+{
+  "name": "noor-halden-portfolio",
+  "version": "1.0.0",
+  "description": "Product, consumer technology and digital brand portfolio",
+  "scripts": { "start": "npx --yes serve . -l 3000" },
+  "license": "MIT"
+}
